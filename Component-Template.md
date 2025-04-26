@@ -33,4 +33,4 @@ import { ComponentName } from "@/components/ComponentName";
 
 export default function Example() {
   return <ComponentName propName="value" />;
-}
+}```
